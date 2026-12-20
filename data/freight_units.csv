@@ -1,0 +1,7 @@
+tag,service,pallet_slots_or_parcel_count,physical_kg,billed_kg,EUR_shipment,lock_basis
+[SYNTHETIC],Air parcel,1,200,240,1140,Freight | TEU scaled by pallet slots | FCL weight proxy | generic cargo only
+[SYNTHETIC],Ocean LCL allocation,1,200,200,174,Freight | TEU scaled by pallet slots | FCL weight proxy | generic cargo only
+[SYNTHETIC],Ocean FCL FEU,24,20000,20000,12000,Freight | TEU scaled by pallet slots | FCL weight proxy | generic cargo only
+[SYNTHETIC],Ocean FCL TEU equivalent,11,9166.66666667,9166.66666667,5500,Freight | TEU scaled by pallet slots | FCL weight proxy | generic cargo only
+[SYNTHETIC],Rail FEU,24,20000,20000,5700,Freight | TEU scaled by pallet slots | FCL weight proxy | generic cargo only
+[SYNTHETIC],Road FTL,37,20000,20000,11400,Freight | TEU scaled by pallet slots | FCL weight proxy | generic cargo only

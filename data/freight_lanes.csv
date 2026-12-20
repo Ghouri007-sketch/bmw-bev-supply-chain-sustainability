@@ -1,0 +1,5 @@
+tag,mode,distance_km,days,flat_EUR_tkm,effective_EUR_tkm,flat_over_lane,gCO2_tkm,EUR_t,kgCO2_t,parcel_EUR,parcel_kgCO2,pareto_intensity,lock_basis
+[SYNTHETIC],Ocean,20000,35,0.03,0.03,1,30,600,600,120,120,False,"Freight | THI Combined SCM pp. 146, 148, 150 | full-load allocated rates | ocean flat proxy | indicative lanes differ"
+[SYNTHETIC],Rail,11000,14,0.06,0.0259090909091,2.31578947368,20,285,220,57,44,True,"Freight | THI Combined SCM pp. 146, 148, 150 | full-load allocated rates | ocean flat proxy | indicative lanes differ"
+[SYNTHETIC],Road,10500,25,0.16,0.0542857142857,2.94736842105,100,570,1050,114,210,False,"Freight | THI Combined SCM pp. 146, 148, 150 | full-load allocated rates | ocean flat proxy | indicative lanes differ"
+[SYNTHETIC],Air,8500,6,2.5,0.670588235294,3.72807017544,600,5700,5100,1140,1020,False,"Freight | THI Combined SCM pp. 146, 148, 150 | full-load allocated rates | ocean flat proxy | indicative lanes differ"

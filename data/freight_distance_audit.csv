@@ -1,0 +1,8 @@
+tag,mode,case,km,EUR_t,EUR_tkm,flat_over_lane,rail_break_even_t,kgCO2_t,assumption,lock_basis
+[SYNTHETIC],Ocean,Reference,20000,600,0.03,1,not applicable,600,Input route and billing,"Diagnostic | [DISCLOSED] Natural resource managment/Combined SCM.pdf pp. 146, 148, 150 | fixed USD quotes"
+[SYNTHETIC],Rail,Reference,11000,285,0.0259090909091,2.31578947368,17.2727272727,220,Input route and billing,"Diagnostic | [DISCLOSED] Natural resource managment/Combined SCM.pdf pp. 146, 148, 150 | fixed USD quotes"
+[SYNTHETIC],Road,Reference,10500,570,0.0542857142857,2.94736842105,not applicable,1050,Input route and billing,"Diagnostic | [DISCLOSED] Natural resource managment/Combined SCM.pdf pp. 146, 148, 150 | fixed USD quotes"
+[SYNTHETIC],Air,Reference,8500,5700,0.670588235294,3.72807017544,not applicable,5100,Input route and billing,"Diagnostic | [DISCLOSED] Natural resource managment/Combined SCM.pdf pp. 146, 148, 150 | fixed USD quotes"
+[SYNTHETIC],Rail,Implied distance,10000,285,0.0285,2.10526315789,19,200,Total divided by USD 0.60 per equipment-km,"Diagnostic | [DISCLOSED] Natural resource managment/Combined SCM.pdf pp. 146, 148, 150 | fixed USD quotes"
+[SYNTHETIC],Road,Implied distance,7500,570,0.076,2.10526315789,not applicable,750,Total divided by USD 1.60 per equipment-km,"Diagnostic | [DISCLOSED] Natural resource managment/Combined SCM.pdf pp. 146, 148, 150 | fixed USD quotes"
+[SYNTHETIC],Air,Actual weight only,8500,4750,0.558823529412,4.47368421053,not applicable,5100,Volumetric uplift excluded,"Diagnostic | [DISCLOSED] Natural resource managment/Combined SCM.pdf pp. 146, 148, 150 | fixed USD quotes"

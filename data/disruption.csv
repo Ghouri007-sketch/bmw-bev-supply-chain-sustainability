@@ -1,0 +1,7 @@
+tag,days,scenario,exposed_days,recovery_equivalent_days,lost_units,EBITDA_EUR,EBITDA_EUR_vehicle,EBITDA_pct,lock_basis
+[SYNTHETIC],25,Unmitigated upper bound,15,0,60,-600000,-600,-10,Resilience | 100% uncovered sales lost in upper bound. Mitigation costs excluded
+[SYNTHETIC],25,Mitigated,10,1,27,-270000,-270,-4.5,Resilience | 100% uncovered sales lost in upper bound. Mitigation costs excluded
+[SYNTHETIC],50,Unmitigated upper bound,40,0,160,-1600000,-1600,-26.6666666667,Resilience | 100% uncovered sales lost in upper bound. Mitigation costs excluded
+[SYNTHETIC],50,Mitigated,35,10,75,-750000,-750,-12.5,Resilience | 100% uncovered sales lost in upper bound. Mitigation costs excluded
+[SYNTHETIC],100,Unmitigated upper bound,90,0,360,-3600000,-3600,-60,Resilience | 100% uncovered sales lost in upper bound. Mitigation costs excluded
+[SYNTHETIC],100,Mitigated,85,30,165,-1650000,-1650,-27.5,Resilience | 100% uncovered sales lost in upper bound. Mitigation costs excluded

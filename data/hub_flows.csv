@@ -1,0 +1,13 @@
+tag,site,region,distance_km,packs,freight_EUR,lock_basis
+[SYNTHETIC],Bavaria,South,160,150,10800,Hub | integer MILP
+[SYNTHETIC],Bavaria,West,580,90,23490,Hub | integer MILP
+[SYNTHETIC],Bavaria,East,510,0,0,Hub | integer MILP
+[SYNTHETIC],Ruhr,South,580,0,0,Hub | integer MILP
+[SYNTHETIC],Ruhr,West,110,0,0,Hub | integer MILP
+[SYNTHETIC],Ruhr,East,790,0,0,Hub | integer MILP
+[SYNTHETIC],Rotterdam,South,740,0,0,Hub | integer MILP
+[SYNTHETIC],Rotterdam,West,210,0,0,Hub | integer MILP
+[SYNTHETIC],Rotterdam,East,960,0,0,Hub | integer MILP
+[SYNTHETIC],CEE,South,630,0,0,Hub | integer MILP
+[SYNTHETIC],CEE,West,890,30,12015,Hub | integer MILP
+[SYNTHETIC],CEE,East,190,90,7695,Hub | integer MILP

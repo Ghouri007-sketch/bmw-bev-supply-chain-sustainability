@@ -1,0 +1,5 @@
+tag,dimension,hypothetical_pct,EU_2030_pct,limit,gap_pp,lock_basis
+[SYNTHETIC],Extraction,6,10,minimum,4,Illustrative supply profile | [DISCLOSED] Art 5 targets. EU level only
+[SYNTHETIC],Processing,28,40,minimum,12,Illustrative supply profile | [DISCLOSED] Art 5 targets. EU level only
+[SYNTHETIC],Recycling,14,25,minimum,11,Illustrative supply profile | [DISCLOSED] Art 5 targets. EU level only
+[SYNTHETIC],One supplier country,82,65,maximum,17,Illustrative supply profile | [DISCLOSED] Art 5 targets. EU level only

@@ -1,0 +1,5 @@
+tag,payload_t,rail_EUR_tkm,ocean_EUR_tkm,rail_minus_ocean,rail_equal_cost_payload_t,lock_basis
+[SYNTHETIC],12,0.0431818181818,0.03,0.0131818181818,17.2727272727,Rail China Europe | FX EUR per USD | Rail and truck payload range | ocean flat proxy held fixed
+[SYNTHETIC],17.2727272727,0.03,0.03,0,17.2727272727,Rail China Europe | FX EUR per USD | Rail and truck payload range | ocean flat proxy held fixed
+[SYNTHETIC],20,0.0259090909091,0.03,-0.00409090909091,17.2727272727,Rail China Europe | FX EUR per USD | Rail and truck payload range | ocean flat proxy held fixed
+[SYNTHETIC],24,0.0215909090909,0.03,-0.00840909090909,17.2727272727,Rail China Europe | FX EUR per USD | Rail and truck payload range | ocean flat proxy held fixed

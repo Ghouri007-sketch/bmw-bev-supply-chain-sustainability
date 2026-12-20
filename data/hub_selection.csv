@@ -1,0 +1,5 @@
+tag,site,open,installed_capacity,used_packs,fixed_EUR,freight_EUR,total_EUR,lock_basis
+[SYNTHETIC],Bavaria,1,240,240,85000,34290,119290,Hub | annual pilot. Independent prior fleet
+[SYNTHETIC],Ruhr,0,0,0,0,0,0,Hub | annual pilot. Independent prior fleet
+[SYNTHETIC],Rotterdam,0,0,0,0,0,0,Hub | annual pilot. Independent prior fleet
+[SYNTHETIC],CEE,1,200,120,65000,19710,84710,Hub | annual pilot. Independent prior fleet

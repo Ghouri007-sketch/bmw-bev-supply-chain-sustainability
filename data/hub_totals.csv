@@ -1,0 +1,2 @@
+tag,annual_packs,available_slots,fixed_EUR,freight_EUR,annual_EUR,EUR_returned_pack,EUR_new_vehicle_allocation,optimality_gap,lock_basis
+[SYNTHETIC],360,440,150000,54000,204000,566.666666667,204,0,Hub | prior fleet annual network cost allocated to EU annual cohort for comparison only

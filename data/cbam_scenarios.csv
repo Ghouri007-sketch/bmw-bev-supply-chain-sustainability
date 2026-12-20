@@ -1,0 +1,6 @@
+tag,scenario,year,imported_t,factor,EUR_certificate,liable_tCO2e,gross_EUR,origin_credit_EUR,net_EUR,EUR_vehicle,lock_basis
+[SYNTHETIC],Baseline,2026,540,0.975,78.82,300.5084,23686.072088,0,23686.072088,23.686072088,CBAM | Q4 €82.32 proxy | fixed route benchmarks and prices | 2028 proposal hypothetical
+[SYNTHETIC],2028 upstream only,2028,540,0.9,78.82,345.1616,27205.637312,0,27205.637312,27.205637312,CBAM | Q4 €82.32 proxy | fixed route benchmarks and prices | 2028 proposal hypothetical
+[SYNTHETIC],2028 proposal,2028,590,0.9,78.82,388.5116,30622.484312,0,30622.484312,30.622484312,CBAM | Q4 €82.32 proxy | fixed route benchmarks and prices | 2028 proposal hypothetical
+[SYNTHETIC],Circular,2026,160,0.975,78.82,31.1976,2458.994832,0,2458.994832,2.458994832,CBAM | Q4 €82.32 proxy | fixed route benchmarks and prices | 2028 proposal hypothetical
+[SYNTHETIC],Full phase-in,2034,540,0,78.82,881,69440.42,0,69440.42,69.44042,CBAM | Q4 €82.32 proxy | fixed route benchmarks and prices | 2028 proposal hypothetical

@@ -1,0 +1,9 @@
+tag,case,rank,sites,EUR_pack_km,EUR_year,delta_EUR,delta_pct,spare,delta_spare,Bavaria_allowed,Bavaria_used,Ruhr_used,Rotterdam_used,CEE_used,lock_basis
+[SYNTHETIC],Reference,1,Bavaria+CEE,0.45,204000,0,0,80,0,240,240,0,0,120,Diagnostic | reoptimized annual portfolios vs reference optimum | ADR surcharges hypothetical
+[SYNTHETIC],Reference,2,Bavaria+Rotterdam,0.45,207795,3795,1.86029411765,100,20,240,240,0,120,0,Diagnostic | reoptimized annual portfolios vs reference optimum | ADR surcharges hypothetical
+[SYNTHETIC],ADR +25%,1,Bavaria+CEE,0.5625,217500,13500,6.61764705882,80,0,240,240,0,0,120,Diagnostic | reoptimized annual portfolios vs reference optimum | ADR surcharges hypothetical
+[SYNTHETIC],ADR +25%,2,Bavaria+Rotterdam,0.5625,218493.75,14493.75,7.10477941176,100,20,240,240,0,120,0,Diagnostic | reoptimized annual portfolios vs reference optimum | ADR surcharges hypothetical
+[SYNTHETIC],ADR +50%,1,Bavaria+Rotterdam,0.675,229192.5,25192.5,12.3492647059,100,20,240,240,0,120,0,Diagnostic | reoptimized annual portfolios vs reference optimum | ADR surcharges hypothetical
+[SYNTHETIC],ADR +50%,2,Bavaria+CEE,0.675,231000,27000,13.2352941176,80,0,240,240,0,0,120,Diagnostic | reoptimized annual portfolios vs reference optimum | ADR surcharges hypothetical
+[SYNTHETIC],Bavaria cap 85%,1,Rotterdam+CEE,0.45,208540,4540,2.22549019608,60,-20,0,0,0,160,200,Diagnostic | reoptimized annual portfolios vs reference optimum | ADR surcharges hypothetical
+[SYNTHETIC],Bavaria cap 85%,2,Bavaria+CEE,0.45,209022,5022,2.46176470588,44,-36,204,204,0,0,156,Diagnostic | reoptimized annual portfolios vs reference optimum | ADR surcharges hypothetical

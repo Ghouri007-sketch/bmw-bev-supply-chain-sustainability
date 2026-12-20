@@ -1,0 +1,101 @@
+tag,scenario,year,route,quarter,imported_t,SEE_tCO2e_t,benchmark_tCO2e_t,factor,EUR_certificate,liable_tCO2e,gross_EUR,origin_credit_EUR,net_EUR,EUR_vehicle,lock_basis
+[SYNTHETIC],Baseline,2026,BF-BOF,1,76,2.1,1.37,0.975,75.36,58.083,4377.13488,0,4377.13488,4.37713488,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],Baseline,2026,BF-BOF,2,76,2.1,1.37,0.975,75.28,58.083,4372.48824,0,4372.48824,4.37248824,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],Baseline,2026,BF-BOF,3,76,2.1,1.37,0.975,82.32,58.083,4781.39256,0,4781.39256,4.78139256,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],Baseline,2026,BF-BOF,4,76,2.1,1.37,0.975,82.32,58.083,4781.39256,0,4781.39256,4.78139256,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],Baseline,2026,Scrap EAF,1,19,0.35,0.072,0.975,75.36,5.3162,400.628832,0,400.628832,0.400628832,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],Baseline,2026,Scrap EAF,2,19,0.35,0.072,0.975,75.28,5.3162,400.203536,0,400.203536,0.400203536,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],Baseline,2026,Scrap EAF,3,19,0.35,0.072,0.975,82.32,5.3162,437.629584,0,437.629584,0.437629584,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],Baseline,2026,Scrap EAF,4,19,0.35,0.072,0.975,82.32,5.3162,437.629584,0,437.629584,0.437629584,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],Baseline,2026,Primary Al,1,28,1.8,1.485,0.975,75.36,9.8595,743.01192,0,743.01192,0.74301192,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],Baseline,2026,Primary Al,2,28,1.8,1.485,0.975,75.28,9.8595,742.22316,0,742.22316,0.74222316,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],Baseline,2026,Primary Al,3,28,1.8,1.485,0.975,82.32,9.8595,811.63404,0,811.63404,0.81163404,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],Baseline,2026,Primary Al,4,28,1.8,1.485,0.975,82.32,9.8595,811.63404,0,811.63404,0.81163404,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],Baseline,2026,Secondary Al,1,12,0.3,0.148,0.975,75.36,1.8684,140.802624,0,140.802624,0.140802624,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],Baseline,2026,Secondary Al,2,12,0.3,0.148,0.975,75.28,1.8684,140.653152,0,140.653152,0.140653152,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],Baseline,2026,Secondary Al,3,12,0.3,0.148,0.975,82.32,1.8684,153.806688,0,153.806688,0.153806688,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],Baseline,2026,Secondary Al,4,12,0.3,0.148,0.975,82.32,1.8684,153.806688,0,153.806688,0.153806688,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],Baseline,2026,Added BF content,1,0,2.1,1.37,0.975,75.36,0,0,0,0,0,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],Baseline,2026,Added BF content,2,0,2.1,1.37,0.975,75.28,0,0,0,0,0,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],Baseline,2026,Added BF content,3,0,2.1,1.37,0.975,82.32,0,0,0,0,0,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],Baseline,2026,Added BF content,4,0,2.1,1.37,0.975,82.32,0,0,0,0,0,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],2028 upstream only,2028,BF-BOF,1,76,2.1,1.37,0.9,75.36,65.892,4965.62112,0,4965.62112,4.96562112,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],2028 upstream only,2028,BF-BOF,2,76,2.1,1.37,0.9,75.28,65.892,4960.34976,0,4960.34976,4.96034976,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],2028 upstream only,2028,BF-BOF,3,76,2.1,1.37,0.9,82.32,65.892,5424.22944,0,5424.22944,5.42422944,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],2028 upstream only,2028,BF-BOF,4,76,2.1,1.37,0.9,82.32,65.892,5424.22944,0,5424.22944,5.42422944,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],2028 upstream only,2028,Scrap EAF,1,19,0.35,0.072,0.9,75.36,5.4188,408.360768,0,408.360768,0.408360768,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],2028 upstream only,2028,Scrap EAF,2,19,0.35,0.072,0.9,75.28,5.4188,407.927264,0,407.927264,0.407927264,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],2028 upstream only,2028,Scrap EAF,3,19,0.35,0.072,0.9,82.32,5.4188,446.075616,0,446.075616,0.446075616,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],2028 upstream only,2028,Scrap EAF,4,19,0.35,0.072,0.9,82.32,5.4188,446.075616,0,446.075616,0.446075616,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],2028 upstream only,2028,Primary Al,1,28,1.8,1.485,0.9,75.36,12.978,978.02208,0,978.02208,0.97802208,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],2028 upstream only,2028,Primary Al,2,28,1.8,1.485,0.9,75.28,12.978,976.98384,0,976.98384,0.97698384,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],2028 upstream only,2028,Primary Al,3,28,1.8,1.485,0.9,82.32,12.978,1068.34896,0,1068.34896,1.06834896,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],2028 upstream only,2028,Primary Al,4,28,1.8,1.485,0.9,82.32,12.978,1068.34896,0,1068.34896,1.06834896,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],2028 upstream only,2028,Secondary Al,1,12,0.3,0.148,0.9,75.36,2.0016,150.840576,0,150.840576,0.150840576,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],2028 upstream only,2028,Secondary Al,2,12,0.3,0.148,0.9,75.28,2.0016,150.680448,0,150.680448,0.150680448,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],2028 upstream only,2028,Secondary Al,3,12,0.3,0.148,0.9,82.32,2.0016,164.771712,0,164.771712,0.164771712,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],2028 upstream only,2028,Secondary Al,4,12,0.3,0.148,0.9,82.32,2.0016,164.771712,0,164.771712,0.164771712,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],2028 upstream only,2028,Added BF content,1,0,2.1,1.37,0.9,75.36,0,0,0,0,0,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],2028 upstream only,2028,Added BF content,2,0,2.1,1.37,0.9,75.28,0,0,0,0,0,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],2028 upstream only,2028,Added BF content,3,0,2.1,1.37,0.9,82.32,0,0,0,0,0,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],2028 upstream only,2028,Added BF content,4,0,2.1,1.37,0.9,82.32,0,0,0,0,0,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],2028 proposal,2028,BF-BOF,1,76,2.1,1.37,0.9,75.36,65.892,4965.62112,0,4965.62112,4.96562112,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],2028 proposal,2028,BF-BOF,2,76,2.1,1.37,0.9,75.28,65.892,4960.34976,0,4960.34976,4.96034976,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],2028 proposal,2028,BF-BOF,3,76,2.1,1.37,0.9,82.32,65.892,5424.22944,0,5424.22944,5.42422944,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],2028 proposal,2028,BF-BOF,4,76,2.1,1.37,0.9,82.32,65.892,5424.22944,0,5424.22944,5.42422944,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],2028 proposal,2028,Scrap EAF,1,19,0.35,0.072,0.9,75.36,5.4188,408.360768,0,408.360768,0.408360768,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],2028 proposal,2028,Scrap EAF,2,19,0.35,0.072,0.9,75.28,5.4188,407.927264,0,407.927264,0.407927264,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],2028 proposal,2028,Scrap EAF,3,19,0.35,0.072,0.9,82.32,5.4188,446.075616,0,446.075616,0.446075616,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],2028 proposal,2028,Scrap EAF,4,19,0.35,0.072,0.9,82.32,5.4188,446.075616,0,446.075616,0.446075616,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],2028 proposal,2028,Primary Al,1,28,1.8,1.485,0.9,75.36,12.978,978.02208,0,978.02208,0.97802208,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],2028 proposal,2028,Primary Al,2,28,1.8,1.485,0.9,75.28,12.978,976.98384,0,976.98384,0.97698384,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],2028 proposal,2028,Primary Al,3,28,1.8,1.485,0.9,82.32,12.978,1068.34896,0,1068.34896,1.06834896,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],2028 proposal,2028,Primary Al,4,28,1.8,1.485,0.9,82.32,12.978,1068.34896,0,1068.34896,1.06834896,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],2028 proposal,2028,Secondary Al,1,12,0.3,0.148,0.9,75.36,2.0016,150.840576,0,150.840576,0.150840576,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],2028 proposal,2028,Secondary Al,2,12,0.3,0.148,0.9,75.28,2.0016,150.680448,0,150.680448,0.150680448,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],2028 proposal,2028,Secondary Al,3,12,0.3,0.148,0.9,82.32,2.0016,164.771712,0,164.771712,0.164771712,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],2028 proposal,2028,Secondary Al,4,12,0.3,0.148,0.9,82.32,2.0016,164.771712,0,164.771712,0.164771712,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],2028 proposal,2028,Added BF content,1,12.5,2.1,1.37,0.9,75.36,10.8375,816.714,0,816.714,0.816714,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],2028 proposal,2028,Added BF content,2,12.5,2.1,1.37,0.9,75.28,10.8375,815.847,0,815.847,0.815847,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],2028 proposal,2028,Added BF content,3,12.5,2.1,1.37,0.9,82.32,10.8375,892.143,0,892.143,0.892143,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],2028 proposal,2028,Added BF content,4,12.5,2.1,1.37,0.9,82.32,10.8375,892.143,0,892.143,0.892143,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],Circular,2026,BF-BOF,1,0,2.1,1.37,0.975,75.36,0,0,0,0,0,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],Circular,2026,BF-BOF,2,0,2.1,1.37,0.975,75.28,0,0,0,0,0,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],Circular,2026,BF-BOF,3,0,2.1,1.37,0.975,82.32,0,0,0,0,0,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],Circular,2026,BF-BOF,4,0,2.1,1.37,0.975,82.32,0,0,0,0,0,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],Circular,2026,Scrap EAF,1,0,0.35,0.072,0.975,75.36,0,0,0,0,0,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],Circular,2026,Scrap EAF,2,0,0.35,0.072,0.975,75.28,0,0,0,0,0,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],Circular,2026,Scrap EAF,3,0,0.35,0.072,0.975,82.32,0,0,0,0,0,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],Circular,2026,Scrap EAF,4,0,0.35,0.072,0.975,82.32,0,0,0,0,0,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],Circular,2026,Primary Al,1,8,1.8,1.485,0.975,75.36,2.817,212.28912,0,212.28912,0.21228912,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],Circular,2026,Primary Al,2,8,1.8,1.485,0.975,75.28,2.817,212.06376,0,212.06376,0.21206376,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],Circular,2026,Primary Al,3,8,1.8,1.485,0.975,82.32,2.817,231.89544,0,231.89544,0.23189544,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],Circular,2026,Primary Al,4,8,1.8,1.485,0.975,82.32,2.817,231.89544,0,231.89544,0.23189544,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],Circular,2026,Secondary Al,1,32,0.3,0.148,0.975,75.36,4.9824,375.473664,0,375.473664,0.375473664,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],Circular,2026,Secondary Al,2,32,0.3,0.148,0.975,75.28,4.9824,375.075072,0,375.075072,0.375075072,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],Circular,2026,Secondary Al,3,32,0.3,0.148,0.975,82.32,4.9824,410.151168,0,410.151168,0.410151168,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],Circular,2026,Secondary Al,4,32,0.3,0.148,0.975,82.32,4.9824,410.151168,0,410.151168,0.410151168,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],Circular,2026,Added BF content,1,0,2.1,1.37,0.975,75.36,0,0,0,0,0,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],Circular,2026,Added BF content,2,0,2.1,1.37,0.975,75.28,0,0,0,0,0,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],Circular,2026,Added BF content,3,0,2.1,1.37,0.975,82.32,0,0,0,0,0,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],Circular,2026,Added BF content,4,0,2.1,1.37,0.975,82.32,0,0,0,0,0,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],Full phase-in,2034,BF-BOF,1,76,2.1,1.37,0,75.36,159.6,12027.456,0,12027.456,12.027456,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],Full phase-in,2034,BF-BOF,2,76,2.1,1.37,0,75.28,159.6,12014.688,0,12014.688,12.014688,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],Full phase-in,2034,BF-BOF,3,76,2.1,1.37,0,82.32,159.6,13138.272,0,13138.272,13.138272,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],Full phase-in,2034,BF-BOF,4,76,2.1,1.37,0,82.32,159.6,13138.272,0,13138.272,13.138272,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],Full phase-in,2034,Scrap EAF,1,19,0.35,0.072,0,75.36,6.65,501.144,0,501.144,0.501144,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],Full phase-in,2034,Scrap EAF,2,19,0.35,0.072,0,75.28,6.65,500.612,0,500.612,0.500612,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],Full phase-in,2034,Scrap EAF,3,19,0.35,0.072,0,82.32,6.65,547.428,0,547.428,0.547428,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],Full phase-in,2034,Scrap EAF,4,19,0.35,0.072,0,82.32,6.65,547.428,0,547.428,0.547428,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],Full phase-in,2034,Primary Al,1,28,1.8,1.485,0,75.36,50.4,3798.144,0,3798.144,3.798144,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],Full phase-in,2034,Primary Al,2,28,1.8,1.485,0,75.28,50.4,3794.112,0,3794.112,3.794112,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],Full phase-in,2034,Primary Al,3,28,1.8,1.485,0,82.32,50.4,4148.928,0,4148.928,4.148928,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],Full phase-in,2034,Primary Al,4,28,1.8,1.485,0,82.32,50.4,4148.928,0,4148.928,4.148928,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],Full phase-in,2034,Secondary Al,1,12,0.3,0.148,0,75.36,3.6,271.296,0,271.296,0.271296,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],Full phase-in,2034,Secondary Al,2,12,0.3,0.148,0,75.28,3.6,271.008,0,271.008,0.271008,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],Full phase-in,2034,Secondary Al,3,12,0.3,0.148,0,82.32,3.6,296.352,0,296.352,0.296352,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],Full phase-in,2034,Secondary Al,4,12,0.3,0.148,0,82.32,3.6,296.352,0,296.352,0.296352,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],Full phase-in,2034,Added BF content,1,0,2.1,1.37,0,75.36,0,0,0,0,0,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],Full phase-in,2034,Added BF content,2,0,2.1,1.37,0,75.28,0,0,0,0,0,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],Full phase-in,2034,Added BF content,3,0,2.1,1.37,0,82.32,0,0,0,0,0,Governance and CBAM | direct emissions | Q4 proxy | component proxy only
+[SYNTHETIC],Full phase-in,2034,Added BF content,4,0,2.1,1.37,0,82.32,0,0,0,0,0,Governance and CBAM | direct emissions | Q4 proxy | component proxy only

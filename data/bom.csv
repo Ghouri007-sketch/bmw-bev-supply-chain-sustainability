@@ -1,0 +1,13 @@
+tag,material,kg_vehicle,tonnes_cohort,share_vehicle_pct,CRM_2020_Y_N,flag_source,lock_basis
+[SYNTHETIC],Li,9.9,9.9,0.396,Y,[DISCLOSED] 2020 CRM Li,BOM | net installed mass before scrap allowance
+[SYNTHETIC],Co,7.2,7.2,0.288,Y,[DISCLOSED] 2020 CRM Co,BOM | net installed mass before scrap allowance
+[SYNTHETIC],Ni Class I feed equivalent,61.2,61.2,2.448,N,[DISCLOSED] 2020 CRM Ni Class I feed equivalent,BOM | net installed mass before scrap allowance
+[SYNTHETIC],Natural graphite,58.5,58.5,2.34,Y,[DISCLOSED] 2020 CRM Natural graphite,BOM | net installed mass before scrap allowance
+[SYNTHETIC],Mn,7.2,7.2,0.288,N,[DISCLOSED] 2020 CRM Mn,BOM | net installed mass before scrap allowance
+[SYNTHETIC],Cu,80,80,3.2,N,[DISCLOSED] 2020 CRM Cu,BOM | net installed mass before scrap allowance
+[SYNTHETIC],Al,320,320,12.8,N,[DISCLOSED] 2020 CRM Al,BOM | net installed mass before scrap allowance
+[SYNTHETIC],Fe as steel,950,950,38,N,[DISCLOSED] 2020 CRM Fe as steel,BOM | net installed mass before scrap allowance
+[SYNTHETIC],Nd,0.46,0.46,0.0184,Y,[DISCLOSED] 2020 CRM Nd,BOM | net installed mass before scrap allowance
+[SYNTHETIC],Pr,0.12,0.12,0.0048,Y,[DISCLOSED] 2020 CRM Pr,BOM | net installed mass before scrap allowance
+[SYNTHETIC],Dy,0.02,0.02,0.0008,Y,[DISCLOSED] 2020 CRM Dy,BOM | net installed mass before scrap allowance
+[SYNTHETIC],B,0.02,0.02,0.0008,Y,[DISCLOSED] 2020 CRM B,BOM | net installed mass before scrap allowance
