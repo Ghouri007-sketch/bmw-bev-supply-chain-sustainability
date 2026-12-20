@@ -1,0 +1,37 @@
+# Local runtimes, caches and secrets
+.venv/
+venv/
+runtime/
+python.zip
+.mplcache/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.env.*
+*.log
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Private source material and working files
+Natural resource managment*/
+*.pdf
+*.xlsx
+*.pptx
+*.docx
+tmp_pages/
+audit_phase1_1/
+*.before
+*.snapshot
+*.diff
+data/page_index.csv
+data/ec_tables.json
+data/inventory.json
+data/sensitivity/
+scenarios/
+code/*
+!code/bmw_scm_nrm_model.py
+!code/check_exports.py
